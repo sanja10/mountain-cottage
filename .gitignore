@@ -1,0 +1,17 @@
+# general
+.DS_Store
+*.log
+.env
+.env.* 
+**/node_modules/
+**/dist/
+**/.angular/
+
+# uploads i build artefakti
+api/uploads/
+api/coverage/
+web/coverage/
+
+# IDE
+.vscode/
+.idea/
